@@ -1,58 +1,65 @@
 const HORMUZ_DATA = {
     "metadata": {
-        "last_updated": "2026-12-30 03:55:15",
-        "total_articles": 11136,
-        "date_range": "Feb 27, 2026 to Dec 30, 2026"
+        "last_updated": "2026-12-31 04:01:43",
+        "total_articles": 10888,
+        "date_range": "Feb 27, 2026 to Dec 31, 2026"
     },
     "timeline": [
         {
             "date": "2026-02-27",
             "volume": 28,
-            "avg_sentiment": 0.05,
-            "fear_count": 7,
-            "escalation_index": 25.5
+            "avg_sentiment": 0.04,
+            "fear_count": 6,
+            "escalation_index": 23.9
         },
         {
             "date": "2026-02-28",
-            "volume": 32,
+            "volume": 34,
             "avg_sentiment": 0.01,
             "fear_count": 7,
-            "escalation_index": 29.3
+            "escalation_index": 30.4
         },
         {
             "date": "2026-03-01",
-            "volume": 49,
+            "volume": 50,
             "avg_sentiment": 0.02,
-            "fear_count": 21,
-            "escalation_index": 65.7
+            "fear_count": 20,
+            "escalation_index": 64.1
         },
         {
             "date": "2026-03-02",
-            "volume": 47,
-            "avg_sentiment": 0.02,
-            "fear_count": 14,
-            "escalation_index": 50.3
+            "volume": 46,
+            "avg_sentiment": 0.01,
+            "fear_count": 13,
+            "escalation_index": 48.7
+        },
+        {
+            "date": "2026-03-03",
+            "volume": 38,
+            "avg_sentiment": 0.01,
+            "fear_count": 9,
+            "escalation_index": 36.5
         },
         {
             "date": "2026-03-04",
-            "volume": 62,
-            "avg_sentiment": 0.02,
-            "fear_count": 14,
-            "escalation_index": 58.0
+            "volume": 23,
+            "avg_sentiment": 0.04,
+            "fear_count": 5,
+            "escalation_index": 19.5
         },
         {
             "date": "2026-03-05",
-            "volume": 25,
+            "volume": 26,
             "avg_sentiment": -0.01,
             "fear_count": 9,
-            "escalation_index": 30.8
+            "escalation_index": 31.3
         },
         {
             "date": "2026-03-06",
             "volume": 7,
-            "avg_sentiment": 0.07,
+            "avg_sentiment": 0.1,
             "fear_count": 1,
-            "escalation_index": 1.9
+            "escalation_index": 0.5
         },
         {
             "date": "2026-03-07",
@@ -63,136 +70,143 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-03-08",
-            "volume": 25,
+            "volume": 23,
             "avg_sentiment": -0.03,
-            "fear_count": 9,
-            "escalation_index": 31.8
+            "fear_count": 8,
+            "escalation_index": 28.9
         },
         {
             "date": "2026-03-09",
-            "volume": 49,
-            "avg_sentiment": 0.02,
-            "fear_count": 8,
-            "escalation_index": 39.6
+            "volume": 44,
+            "avg_sentiment": 0.03,
+            "fear_count": 6,
+            "escalation_index": 32.5
         },
         {
             "date": "2026-03-10",
-            "volume": 59,
+            "volume": 62,
             "avg_sentiment": 0.04,
-            "fear_count": 16,
-            "escalation_index": 59.3
+            "fear_count": 17,
+            "escalation_index": 63.1
         },
         {
             "date": "2026-03-11",
-            "volume": 60,
-            "avg_sentiment": 0.07,
-            "fear_count": 19,
-            "escalation_index": 64.7
+            "volume": 54,
+            "avg_sentiment": 0.06,
+            "fear_count": 18,
+            "escalation_index": 59.8
         },
         {
             "date": "2026-03-12",
-            "volume": 46,
+            "volume": 48,
             "avg_sentiment": 0.02,
             "fear_count": 14,
-            "escalation_index": 50.2
+            "escalation_index": 51.1
+        },
+        {
+            "date": "2026-03-13",
+            "volume": 46,
+            "avg_sentiment": 0.03,
+            "fear_count": 8,
+            "escalation_index": 37.5
         },
         {
             "date": "2026-03-14",
-            "volume": 66,
-            "avg_sentiment": 0.04,
-            "fear_count": 8,
-            "escalation_index": 47.2
+            "volume": 33,
+            "avg_sentiment": 0.03,
+            "fear_count": 2,
+            "escalation_index": 19.0
         },
         {
             "date": "2026-03-15",
-            "volume": 78,
-            "avg_sentiment": 0.03,
-            "fear_count": 5,
-            "escalation_index": 47.5
+            "volume": 77,
+            "avg_sentiment": 0.05,
+            "fear_count": 4,
+            "escalation_index": 44.2
         },
         {
             "date": "2026-03-16",
-            "volume": 44,
+            "volume": 40,
             "avg_sentiment": 0.08,
             "fear_count": 8,
-            "escalation_index": 34.1
+            "escalation_index": 32.0
         },
         {
             "date": "2026-03-17",
-            "volume": 57,
-            "avg_sentiment": 0.06,
+            "volume": 60,
+            "avg_sentiment": 0.07,
             "fear_count": 6,
-            "escalation_index": 37.4
+            "escalation_index": 38.3
         },
         {
             "date": "2026-03-18",
-            "volume": 49,
-            "avg_sentiment": 0.06,
+            "volume": 46,
+            "avg_sentiment": 0.04,
             "fear_count": 11,
-            "escalation_index": 43.5
+            "escalation_index": 43.0
         },
         {
             "date": "2026-03-19",
-            "volume": 60,
-            "avg_sentiment": 0.05,
+            "volume": 63,
+            "avg_sentiment": 0.06,
             "fear_count": 7,
-            "escalation_index": 41.3
+            "escalation_index": 42.3
         },
         {
             "date": "2026-03-20",
-            "volume": 30,
+            "volume": 29,
             "avg_sentiment": -0.02,
-            "fear_count": 4,
-            "escalation_index": 23.9
+            "fear_count": 3,
+            "escalation_index": 21.5
         },
         {
             "date": "2026-03-21",
             "volume": 37,
             "avg_sentiment": 0.04,
             "fear_count": 7,
-            "escalation_index": 30.5
+            "escalation_index": 30.7
         },
         {
             "date": "2026-03-22",
-            "volume": 45,
+            "volume": 48,
             "avg_sentiment": 0.01,
-            "fear_count": 18,
-            "escalation_index": 57.9
+            "fear_count": 17,
+            "escalation_index": 57.6
         },
         {
             "date": "2026-03-23",
-            "volume": 44,
+            "volume": 43,
             "avg_sentiment": 0.02,
-            "fear_count": 4,
-            "escalation_index": 29.0
+            "fear_count": 5,
+            "escalation_index": 30.3
         },
         {
             "date": "2026-03-24",
             "volume": 40,
             "avg_sentiment": 0.07,
             "fear_count": 10,
-            "escalation_index": 36.7
+            "escalation_index": 36.4
         },
         {
             "date": "2026-03-25",
-            "volume": 65,
+            "volume": 64,
             "avg_sentiment": -0.02,
-            "fear_count": 11,
-            "escalation_index": 55.6
+            "fear_count": 12,
+            "escalation_index": 56.8
         },
         {
             "date": "2026-03-26",
-            "volume": 47,
-            "avg_sentiment": 0.05,
+            "volume": 49,
+            "avg_sentiment": 0.06,
             "fear_count": 10,
-            "escalation_index": 40.8
+            "escalation_index": 41.5
         },
         {
             "date": "2026-03-27",
-            "volume": 32,
+            "volume": 31,
             "avg_sentiment": -0.0,
             "fear_count": 6,
-            "escalation_index": 28.2
+            "escalation_index": 27.7
         },
         {
             "date": "2026-03-28",
@@ -210,10 +224,10 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-03-30",
-            "volume": 32,
+            "volume": 33,
             "avg_sentiment": 0.03,
             "fear_count": 8,
-            "escalation_index": 30.6
+            "escalation_index": 31.0
         },
         {
             "date": "2026-03-31",
@@ -224,66 +238,66 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-04-01",
-            "volume": 34,
-            "avg_sentiment": 0.08,
-            "fear_count": 3,
-            "escalation_index": 19.2
+            "volume": 37,
+            "avg_sentiment": 0.05,
+            "fear_count": 2,
+            "escalation_index": 19.8
         },
         {
             "date": "2026-04-02",
-            "volume": 30,
-            "avg_sentiment": 0.02,
-            "fear_count": 5,
-            "escalation_index": 24.2
+            "volume": 33,
+            "avg_sentiment": 0.01,
+            "fear_count": 6,
+            "escalation_index": 28.0
         },
         {
             "date": "2026-04-03",
-            "volume": 17,
-            "avg_sentiment": -0.03,
+            "volume": 18,
+            "avg_sentiment": -0.04,
             "fear_count": 3,
-            "escalation_index": 15.8
+            "escalation_index": 16.8
         },
         {
             "date": "2026-04-04",
-            "volume": 22,
+            "volume": 21,
             "avg_sentiment": -0.02,
-            "fear_count": 2,
-            "escalation_index": 16.0
+            "fear_count": 3,
+            "escalation_index": 17.3
         },
         {
             "date": "2026-04-05",
-            "volume": 25,
+            "volume": 26,
             "avg_sentiment": 0.01,
-            "fear_count": 4,
-            "escalation_index": 20.0
+            "fear_count": 3,
+            "escalation_index": 18.3
         },
         {
             "date": "2026-04-06",
-            "volume": 39,
+            "volume": 37,
             "avg_sentiment": -0.0,
-            "fear_count": 13,
-            "escalation_index": 45.7
+            "fear_count": 11,
+            "escalation_index": 40.7
         },
         {
             "date": "2026-04-07",
-            "volume": 65,
+            "volume": 64,
             "avg_sentiment": 0.01,
             "fear_count": 9,
-            "escalation_index": 50.0
+            "escalation_index": 49.3
         },
         {
             "date": "2026-04-08",
-            "volume": 46,
+            "volume": 47,
             "avg_sentiment": 0.08,
             "fear_count": 4,
-            "escalation_index": 26.8
+            "escalation_index": 27.3
         },
         {
             "date": "2026-04-09",
-            "volume": 48,
-            "avg_sentiment": 0.02,
+            "volume": 43,
+            "avg_sentiment": 0.04,
             "fear_count": 6,
-            "escalation_index": 35.1
+            "escalation_index": 31.7
         },
         {
             "date": "2026-04-10",
@@ -294,31 +308,31 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-04-11",
-            "volume": 49,
+            "volume": 47,
             "avg_sentiment": -0.05,
             "fear_count": 5,
-            "escalation_index": 36.9
+            "escalation_index": 36.0
         },
         {
             "date": "2026-04-12",
-            "volume": 52,
-            "avg_sentiment": 0.02,
+            "volume": 53,
+            "avg_sentiment": 0.03,
             "fear_count": 17,
             "escalation_index": 59.1
         },
         {
             "date": "2026-04-13",
             "volume": 46,
-            "avg_sentiment": -0.01,
+            "avg_sentiment": 0.0,
             "fear_count": 4,
-            "escalation_index": 31.7
+            "escalation_index": 30.8
         },
         {
             "date": "2026-04-14",
-            "volume": 29,
-            "avg_sentiment": 0.07,
+            "volume": 30,
+            "avg_sentiment": 0.06,
             "fear_count": 3,
-            "escalation_index": 17.2
+            "escalation_index": 17.8
         },
         {
             "date": "2026-04-15",
@@ -331,57 +345,57 @@ const HORMUZ_DATA = {
             "date": "2026-04-16",
             "volume": 72,
             "avg_sentiment": 0.04,
-            "fear_count": 10,
-            "escalation_index": 54.0
+            "fear_count": 9,
+            "escalation_index": 52.2
         },
         {
             "date": "2026-04-17",
-            "volume": 36,
-            "avg_sentiment": 0.02,
+            "volume": 35,
+            "avg_sentiment": 0.03,
             "fear_count": 5,
-            "escalation_index": 27.0
+            "escalation_index": 26.0
         },
         {
             "date": "2026-04-18",
-            "volume": 60,
+            "volume": 56,
             "avg_sentiment": 0.0,
             "fear_count": 2,
-            "escalation_index": 34.0
+            "escalation_index": 32.0
         },
         {
             "date": "2026-04-19",
-            "volume": 36,
-            "avg_sentiment": 0.06,
+            "volume": 33,
+            "avg_sentiment": 0.05,
             "fear_count": 2,
-            "escalation_index": 19.2
+            "escalation_index": 17.9
         },
         {
             "date": "2026-04-20",
-            "volume": 26,
-            "avg_sentiment": 0.01,
-            "fear_count": 2,
-            "escalation_index": 16.3
+            "volume": 22,
+            "avg_sentiment": 0.02,
+            "fear_count": 1,
+            "escalation_index": 11.8
         },
         {
             "date": "2026-04-21",
-            "volume": 32,
+            "volume": 33,
             "avg_sentiment": 0.05,
             "fear_count": 3,
-            "escalation_index": 19.6
+            "escalation_index": 20.1
         },
         {
             "date": "2026-04-22",
-            "volume": 31,
-            "avg_sentiment": -0.01,
+            "volume": 33,
+            "avg_sentiment": 0.0,
             "fear_count": 4,
-            "escalation_index": 23.8
+            "escalation_index": 24.3
         },
         {
             "date": "2026-04-23",
-            "volume": 26,
+            "volume": 24,
             "avg_sentiment": -0.0,
             "fear_count": 6,
-            "escalation_index": 25.2
+            "escalation_index": 24.2
         },
         {
             "date": "2026-04-24",
@@ -406,80 +420,80 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-04-27",
-            "volume": 23,
-            "avg_sentiment": 0.06,
-            "fear_count": 6,
-            "escalation_index": 20.6
+            "volume": 20,
+            "avg_sentiment": 0.05,
+            "fear_count": 5,
+            "escalation_index": 17.4
         },
         {
             "date": "2026-04-28",
-            "volume": 14,
-            "avg_sentiment": 0.03,
+            "volume": 13,
+            "avg_sentiment": 0.04,
             "fear_count": 4,
-            "escalation_index": 13.3
+            "escalation_index": 12.7
         },
         {
             "date": "2026-04-29",
-            "volume": 13,
+            "volume": 12,
             "avg_sentiment": 0.02,
-            "fear_count": 2,
-            "escalation_index": 9.6
+            "fear_count": 1,
+            "escalation_index": 7.0
         },
         {
             "date": "2026-04-30",
-            "volume": 12,
+            "volume": 13,
             "avg_sentiment": 0.01,
             "fear_count": 2,
-            "escalation_index": 9.8
+            "escalation_index": 9.9
         },
         {
             "date": "2026-05-01",
-            "volume": 9,
+            "volume": 8,
             "avg_sentiment": 0.04,
             "fear_count": 1,
-            "escalation_index": 4.4
+            "escalation_index": 3.9
         },
         {
             "date": "2026-05-02",
             "volume": 19,
             "avg_sentiment": 0.09,
             "fear_count": 2,
-            "escalation_index": 9.2
+            "escalation_index": 9.0
         },
         {
             "date": "2026-05-03",
             "volume": 52,
-            "avg_sentiment": -0.01,
-            "fear_count": 8,
-            "escalation_index": 42.4
+            "avg_sentiment": 0.0,
+            "fear_count": 7,
+            "escalation_index": 39.8
         },
         {
             "date": "2026-05-04",
             "volume": 50,
-            "avg_sentiment": 0.01,
-            "fear_count": 13,
-            "escalation_index": 50.7
+            "avg_sentiment": 0.0,
+            "fear_count": 14,
+            "escalation_index": 52.8
         },
         {
             "date": "2026-05-05",
-            "volume": 33,
+            "volume": 32,
             "avg_sentiment": 0.01,
             "fear_count": 3,
-            "escalation_index": 22.2
+            "escalation_index": 21.3
         },
         {
             "date": "2026-05-06",
-            "volume": 47,
-            "avg_sentiment": -0.04,
+            "volume": 49,
+            "avg_sentiment": -0.03,
             "fear_count": 6,
-            "escalation_index": 37.4
+            "escalation_index": 38.1
         },
         {
             "date": "2026-05-07",
             "volume": 15,
-            "avg_sentiment": 0.04,
+            "avg_sentiment": 0.03,
             "fear_count": 5,
-            "escalation_index": 15.6
+            "escalation_index": 16.1
         },
         {
             "date": "2026-05-08",
@@ -490,10 +504,10 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-05-09",
-            "volume": 2,
+            "volume": 3,
             "avg_sentiment": 0.0,
-            "fear_count": 2,
-            "escalation_index": 5.0
+            "fear_count": 3,
+            "escalation_index": 7.5
         },
         {
             "date": "2026-05-10",
@@ -505,128 +519,135 @@ const HORMUZ_DATA = {
         {
             "date": "2026-05-11",
             "volume": 69,
-            "avg_sentiment": 0.03,
-            "fear_count": 16,
-            "escalation_index": 65.2
+            "avg_sentiment": 0.02,
+            "fear_count": 14,
+            "escalation_index": 61.3
         },
         {
             "date": "2026-05-12",
             "volume": 33,
             "avg_sentiment": 0.01,
-            "fear_count": 6,
-            "escalation_index": 28.0
+            "fear_count": 5,
+            "escalation_index": 25.9
         },
         {
             "date": "2026-05-13",
-            "volume": 43,
-            "avg_sentiment": -0.01,
+            "volume": 44,
+            "avg_sentiment": -0.02,
             "fear_count": 6,
-            "escalation_index": 34.2
+            "escalation_index": 35.0
         },
         {
             "date": "2026-05-14",
             "volume": 36,
             "avg_sentiment": 0.05,
             "fear_count": 5,
-            "escalation_index": 25.7
+            "escalation_index": 25.6
+        },
+        {
+            "date": "2026-05-15",
+            "volume": 11,
+            "avg_sentiment": 0.01,
+            "fear_count": 2,
+            "escalation_index": 9.0
         },
         {
             "date": "2026-05-16",
-            "volume": 25,
-            "avg_sentiment": 0.02,
-            "fear_count": 7,
-            "escalation_index": 25.5
+            "volume": 14,
+            "avg_sentiment": 0.06,
+            "fear_count": 5,
+            "escalation_index": 14.2
         },
         {
             "date": "2026-05-17",
-            "volume": 29,
+            "volume": 30,
             "avg_sentiment": 0.04,
             "fear_count": 1,
-            "escalation_index": 14.6
+            "escalation_index": 15.2
         },
         {
             "date": "2026-05-18",
-            "volume": 34,
+            "volume": 31,
             "avg_sentiment": 0.03,
-            "fear_count": 8,
-            "escalation_index": 31.5
+            "fear_count": 9,
+            "escalation_index": 31.8
         },
         {
             "date": "2026-05-19",
-            "volume": 31,
-            "avg_sentiment": -0.06,
+            "volume": 29,
+            "avg_sentiment": -0.07,
             "fear_count": 4,
-            "escalation_index": 26.6
+            "escalation_index": 26.2
         },
         {
             "date": "2026-05-20",
             "volume": 33,
-            "avg_sentiment": 0.04,
+            "avg_sentiment": 0.05,
             "fear_count": 4,
-            "escalation_index": 22.4
+            "escalation_index": 22.2
         },
         {
             "date": "2026-05-21",
-            "volume": 40,
+            "volume": 36,
             "avg_sentiment": -0.09,
-            "fear_count": 9,
-            "escalation_index": 42.5
+            "fear_count": 7,
+            "escalation_index": 36.4
         },
         {
             "date": "2026-05-22",
-            "volume": 29,
-            "avg_sentiment": 0.04,
+            "volume": 27,
+            "avg_sentiment": 0.03,
             "fear_count": 7,
-            "escalation_index": 26.7
+            "escalation_index": 26.0
         },
         {
             "date": "2026-05-23",
-            "volume": 24,
-            "avg_sentiment": 0.08,
-            "fear_count": 1,
-            "escalation_index": 9.8
+            "volume": 26,
+            "avg_sentiment": 0.1,
+            "fear_count": 2,
+            "escalation_index": 11.8
         },
         {
             "date": "2026-05-24",
-            "volume": 31,
+            "volume": 32,
             "avg_sentiment": -0.0,
-            "fear_count": 4,
-            "escalation_index": 23.5
+            "fear_count": 5,
+            "escalation_index": 26.0
         },
         {
             "date": "2026-05-25",
-            "volume": 27,
-            "avg_sentiment": -0.02,
+            "volume": 25,
+            "avg_sentiment": -0.0,
             "fear_count": 3,
-            "escalation_index": 20.6
+            "escalation_index": 18.7
         },
         {
             "date": "2026-05-26",
-            "volume": 28,
-            "avg_sentiment": 0.02,
-            "fear_count": 3,
-            "escalation_index": 18.9
+            "volume": 31,
+            "avg_sentiment": 0.03,
+            "fear_count": 4,
+            "escalation_index": 22.1
         },
         {
             "date": "2026-05-27",
-            "volume": 36,
+            "volume": 35,
             "avg_sentiment": 0.03,
             "fear_count": 10,
-            "escalation_index": 36.3
+            "escalation_index": 35.8
         },
         {
             "date": "2026-05-28",
-            "volume": 28,
+            "volume": 25,
             "avg_sentiment": -0.01,
             "fear_count": 3,
-            "escalation_index": 20.5
+            "escalation_index": 19.1
         },
         {
             "date": "2026-05-29",
-            "volume": 16,
+            "volume": 15,
             "avg_sentiment": 0.06,
             "fear_count": 2,
-            "escalation_index": 9.1
+            "escalation_index": 8.4
         },
         {
             "date": "2026-05-30",
@@ -637,24 +658,24 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-05-31",
-            "volume": 21,
+            "volume": 20,
             "avg_sentiment": 0.07,
-            "fear_count": 5,
-            "escalation_index": 17.0
+            "fear_count": 3,
+            "escalation_index": 12.5
         },
         {
             "date": "2026-06-01",
             "volume": 24,
-            "avg_sentiment": -0.03,
+            "avg_sentiment": 0.02,
             "fear_count": 4,
-            "escalation_index": 21.3
+            "escalation_index": 18.8
         },
         {
             "date": "2026-06-02",
-            "volume": 17,
+            "volume": 18,
             "avg_sentiment": 0.04,
             "fear_count": 1,
-            "escalation_index": 8.7
+            "escalation_index": 8.9
         },
         {
             "date": "2026-06-03",
@@ -672,31 +693,31 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-06-05",
-            "volume": 11,
+            "volume": 10,
             "avg_sentiment": 0.05,
             "fear_count": 1,
-            "escalation_index": 5.0
+            "escalation_index": 4.3
         },
         {
             "date": "2026-06-06",
-            "volume": 14,
+            "volume": 16,
             "avg_sentiment": -0.08,
             "fear_count": 3,
-            "escalation_index": 17.0
+            "escalation_index": 17.8
         },
         {
             "date": "2026-06-07",
-            "volume": 24,
+            "volume": 23,
             "avg_sentiment": -0.01,
             "fear_count": 4,
-            "escalation_index": 20.5
+            "escalation_index": 20.0
         },
         {
             "date": "2026-06-08",
-            "volume": 29,
-            "avg_sentiment": 0.08,
+            "volume": 28,
+            "avg_sentiment": 0.07,
             "fear_count": 2,
-            "escalation_index": 14.5
+            "escalation_index": 14.6
         },
         {
             "date": "2026-06-09",
@@ -707,17 +728,17 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-06-10",
-            "volume": 33,
-            "avg_sentiment": -0.01,
-            "fear_count": 2,
-            "escalation_index": 20.8
+            "volume": 31,
+            "avg_sentiment": 0.02,
+            "fear_count": 3,
+            "escalation_index": 20.6
         },
         {
             "date": "2026-06-11",
-            "volume": 29,
+            "volume": 27,
             "avg_sentiment": -0.0,
-            "fear_count": 8,
-            "escalation_index": 30.7
+            "fear_count": 9,
+            "escalation_index": 31.6
         },
         {
             "date": "2026-06-12",
@@ -735,234 +756,234 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-06-14",
-            "volume": 70,
-            "avg_sentiment": 0.06,
-            "fear_count": 11,
-            "escalation_index": 54.0
+            "volume": 73,
+            "avg_sentiment": 0.03,
+            "fear_count": 10,
+            "escalation_index": 54.8
         },
         {
             "date": "2026-06-15",
-            "volume": 47,
-            "avg_sentiment": 0.04,
-            "fear_count": 5,
-            "escalation_index": 31.6
+            "volume": 40,
+            "avg_sentiment": 0.05,
+            "fear_count": 3,
+            "escalation_index": 23.3
         },
         {
             "date": "2026-06-16",
-            "volume": 54,
-            "avg_sentiment": 0.02,
-            "fear_count": 7,
-            "escalation_index": 40.1
+            "volume": 56,
+            "avg_sentiment": 0.0,
+            "fear_count": 8,
+            "escalation_index": 43.8
         },
         {
             "date": "2026-06-17",
             "volume": 60,
             "avg_sentiment": 0.0,
             "fear_count": 7,
-            "escalation_index": 43.8
+            "escalation_index": 43.9
         },
         {
             "date": "2026-06-18",
-            "volume": 43,
-            "avg_sentiment": -0.05,
+            "volume": 44,
+            "avg_sentiment": -0.06,
             "fear_count": 4,
-            "escalation_index": 32.2
+            "escalation_index": 33.1
         },
         {
             "date": "2026-06-19",
-            "volume": 60,
+            "volume": 59,
             "avg_sentiment": -0.03,
             "fear_count": 0,
-            "escalation_index": 31.4
+            "escalation_index": 30.9
         },
         {
             "date": "2026-06-20",
-            "volume": 19,
+            "volume": 20,
             "avg_sentiment": -0.03,
             "fear_count": 1,
-            "escalation_index": 13.0
+            "escalation_index": 13.4
         },
         {
             "date": "2026-06-21",
-            "volume": 50,
-            "avg_sentiment": -0.04,
-            "fear_count": 8,
-            "escalation_index": 43.2
+            "volume": 49,
+            "avg_sentiment": -0.03,
+            "fear_count": 7,
+            "escalation_index": 40.0
         },
         {
             "date": "2026-06-22",
-            "volume": 48,
+            "volume": 45,
             "avg_sentiment": -0.0,
             "fear_count": 6,
-            "escalation_index": 36.0
+            "escalation_index": 34.5
         },
         {
             "date": "2026-06-23",
-            "volume": 33,
-            "avg_sentiment": 0.0,
-            "fear_count": 6,
-            "escalation_index": 28.4
-        },
-        {
-            "date": "2026-06-24",
-            "volume": 68,
-            "avg_sentiment": 0.01,
-            "fear_count": 20,
-            "escalation_index": 73.6
-        },
-        {
-            "date": "2026-06-25",
-            "volume": 43,
-            "avg_sentiment": 0.03,
-            "fear_count": 18,
-            "escalation_index": 56.1
-        },
-        {
-            "date": "2026-06-26",
-            "volume": 18,
-            "avg_sentiment": -0.01,
-            "fear_count": 9,
-            "escalation_index": 27.6
-        },
-        {
-            "date": "2026-06-27",
-            "volume": 14,
-            "avg_sentiment": 0.11,
-            "fear_count": 2,
-            "escalation_index": 5.5
-        },
-        {
-            "date": "2026-06-28",
-            "volume": 32,
-            "avg_sentiment": 0.03,
-            "fear_count": 3,
-            "escalation_index": 20.6
-        },
-        {
-            "date": "2026-06-29",
             "volume": 32,
             "avg_sentiment": 0.0,
             "fear_count": 6,
             "escalation_index": 27.9
         },
         {
+            "date": "2026-06-24",
+            "volume": 68,
+            "avg_sentiment": 0.01,
+            "fear_count": 20,
+            "escalation_index": 73.5
+        },
+        {
+            "date": "2026-06-25",
+            "volume": 41,
+            "avg_sentiment": 0.04,
+            "fear_count": 17,
+            "escalation_index": 52.5
+        },
+        {
+            "date": "2026-06-26",
+            "volume": 21,
+            "avg_sentiment": -0.04,
+            "fear_count": 10,
+            "escalation_index": 32.3
+        },
+        {
+            "date": "2026-06-27",
+            "volume": 14,
+            "avg_sentiment": 0.11,
+            "fear_count": 3,
+            "escalation_index": 7.5
+        },
+        {
+            "date": "2026-06-28",
+            "volume": 34,
+            "avg_sentiment": 0.03,
+            "fear_count": 3,
+            "escalation_index": 21.7
+        },
+        {
+            "date": "2026-06-29",
+            "volume": 33,
+            "avg_sentiment": -0.01,
+            "fear_count": 6,
+            "escalation_index": 29.1
+        },
+        {
             "date": "2026-06-30",
-            "volume": 19,
+            "volume": 18,
             "avg_sentiment": -0.04,
             "fear_count": 2,
-            "escalation_index": 15.3
+            "escalation_index": 14.9
         },
         {
             "date": "2026-07-01",
             "volume": 28,
             "avg_sentiment": -0.03,
-            "fear_count": 4,
-            "escalation_index": 23.3
+            "fear_count": 5,
+            "escalation_index": 25.3
         },
         {
             "date": "2026-07-02",
-            "volume": 18,
-            "avg_sentiment": -0.05,
-            "fear_count": 1,
-            "escalation_index": 13.3
-        },
-        {
-            "date": "2026-07-03",
-            "volume": 7,
-            "avg_sentiment": -0.03,
+            "volume": 15,
+            "avg_sentiment": -0.08,
             "fear_count": 0,
-            "escalation_index": 5.0
-        },
-        {
-            "date": "2026-07-04",
-            "volume": 17,
-            "avg_sentiment": 0.1,
-            "fear_count": 1,
-            "escalation_index": 5.4
-        },
-        {
-            "date": "2026-07-05",
-            "volume": 18,
-            "avg_sentiment": -0.01,
-            "fear_count": 1,
             "escalation_index": 11.5
         },
         {
+            "date": "2026-07-03",
+            "volume": 8,
+            "avg_sentiment": 0.07,
+            "fear_count": 0,
+            "escalation_index": 0.6
+        },
+        {
+            "date": "2026-07-04",
+            "volume": 16,
+            "avg_sentiment": 0.06,
+            "fear_count": 1,
+            "escalation_index": 6.9
+        },
+        {
+            "date": "2026-07-05",
+            "volume": 17,
+            "avg_sentiment": -0.01,
+            "fear_count": 1,
+            "escalation_index": 11.0
+        },
+        {
             "date": "2026-07-06",
-            "volume": 64,
-            "avg_sentiment": 0.01,
-            "fear_count": 5,
-            "escalation_index": 41.6
+            "volume": 63,
+            "avg_sentiment": 0.02,
+            "fear_count": 4,
+            "escalation_index": 38.5
         },
         {
             "date": "2026-07-07",
-            "volume": 36,
-            "avg_sentiment": 0.03,
-            "fear_count": 4,
-            "escalation_index": 24.7
+            "volume": 34,
+            "avg_sentiment": 0.02,
+            "fear_count": 5,
+            "escalation_index": 26.2
         },
         {
             "date": "2026-07-08",
-            "volume": 40,
+            "volume": 38,
             "avg_sentiment": 0.02,
             "fear_count": 9,
-            "escalation_index": 37.2
+            "escalation_index": 36.1
         },
         {
             "date": "2026-07-09",
-            "volume": 39,
+            "volume": 37,
             "avg_sentiment": 0.01,
             "fear_count": 6,
-            "escalation_index": 31.2
+            "escalation_index": 30.2
         },
         {
             "date": "2026-07-10",
-            "volume": 22,
-            "avg_sentiment": 0.06,
+            "volume": 21,
+            "avg_sentiment": 0.07,
             "fear_count": 2,
-            "escalation_index": 12.0
+            "escalation_index": 11.1
         },
         {
             "date": "2026-07-11",
-            "volume": 49,
+            "volume": 53,
             "avg_sentiment": 0.03,
-            "fear_count": 7,
-            "escalation_index": 37.1
+            "fear_count": 9,
+            "escalation_index": 43.2
         },
         {
             "date": "2026-07-12",
-            "volume": 71,
+            "volume": 70,
             "avg_sentiment": 0.03,
-            "fear_count": 10,
-            "escalation_index": 54.1
+            "fear_count": 9,
+            "escalation_index": 51.3
         },
         {
             "date": "2026-07-13",
             "volume": 55,
             "avg_sentiment": -0.03,
             "fear_count": 12,
-            "escalation_index": 53.1
+            "escalation_index": 53.2
         },
         {
             "date": "2026-07-14",
             "volume": 45,
-            "avg_sentiment": -0.05,
+            "avg_sentiment": -0.03,
             "fear_count": 9,
-            "escalation_index": 43.0
+            "escalation_index": 42.2
         },
         {
             "date": "2026-07-15",
-            "volume": 58,
-            "avg_sentiment": -0.01,
-            "fear_count": 9,
-            "escalation_index": 47.5
+            "volume": 57,
+            "avg_sentiment": -0.0,
+            "fear_count": 8,
+            "escalation_index": 44.7
         },
         {
             "date": "2026-07-16",
-            "volume": 29,
-            "avg_sentiment": -0.02,
+            "volume": 30,
+            "avg_sentiment": -0.03,
             "fear_count": 9,
-            "escalation_index": 33.5
+            "escalation_index": 34.3
         },
         {
             "date": "2026-07-17",
@@ -987,31 +1008,31 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-07-20",
-            "volume": 21,
+            "volume": 20,
             "avg_sentiment": 0.08,
             "fear_count": 4,
-            "escalation_index": 14.7
+            "escalation_index": 14.0
         },
         {
             "date": "2026-07-21",
             "volume": 24,
-            "avg_sentiment": 0.0,
-            "fear_count": 4,
-            "escalation_index": 19.8
+            "avg_sentiment": 0.01,
+            "fear_count": 5,
+            "escalation_index": 21.6
         },
         {
             "date": "2026-07-22",
-            "volume": 18,
-            "avg_sentiment": -0.09,
+            "volume": 17,
+            "avg_sentiment": -0.1,
             "fear_count": 1,
-            "escalation_index": 15.6
+            "escalation_index": 15.4
         },
         {
             "date": "2026-07-23",
-            "volume": 21,
-            "avg_sentiment": -0.01,
-            "fear_count": 6,
-            "escalation_index": 22.9
+            "volume": 20,
+            "avg_sentiment": 0.03,
+            "fear_count": 4,
+            "escalation_index": 16.6
         },
         {
             "date": "2026-07-24",
@@ -1022,31 +1043,31 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-07-25",
-            "volume": 11,
+            "volume": 12,
             "avg_sentiment": 0.03,
             "fear_count": 3,
-            "escalation_index": 9.9
+            "escalation_index": 10.6
         },
         {
             "date": "2026-07-26",
-            "volume": 15,
-            "avg_sentiment": -0.06,
-            "fear_count": 0,
-            "escalation_index": 10.5
+            "volume": 17,
+            "avg_sentiment": -0.05,
+            "fear_count": 1,
+            "escalation_index": 13.0
         },
         {
             "date": "2026-07-27",
             "volume": 26,
-            "avg_sentiment": 0.1,
+            "avg_sentiment": 0.11,
             "fear_count": 2,
-            "escalation_index": 12.0
+            "escalation_index": 11.4
         },
         {
             "date": "2026-07-28",
             "volume": 20,
-            "avg_sentiment": -0.01,
-            "fear_count": 3,
-            "escalation_index": 16.4
+            "avg_sentiment": 0.01,
+            "fear_count": 4,
+            "escalation_index": 17.6
         },
         {
             "date": "2026-07-29",
@@ -1078,115 +1099,122 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-08-02",
-            "volume": 27,
+            "volume": 28,
             "avg_sentiment": 0.04,
             "fear_count": 1,
-            "escalation_index": 13.4
+            "escalation_index": 13.8
         },
         {
             "date": "2026-08-03",
-            "volume": 44,
-            "avg_sentiment": 0.02,
+            "volume": 42,
+            "avg_sentiment": 0.03,
             "fear_count": 2,
-            "escalation_index": 24.9
+            "escalation_index": 23.7
         },
         {
             "date": "2026-08-04",
             "volume": 49,
-            "avg_sentiment": -0.03,
+            "avg_sentiment": -0.04,
             "fear_count": 2,
-            "escalation_index": 29.8
+            "escalation_index": 30.6
         },
         {
             "date": "2026-08-05",
-            "volume": 57,
+            "volume": 55,
             "avg_sentiment": 0.01,
             "fear_count": 3,
-            "escalation_index": 33.9
+            "escalation_index": 33.0
         },
         {
             "date": "2026-08-06",
             "volume": 42,
-            "avg_sentiment": 0.0,
+            "avg_sentiment": 0.02,
             "fear_count": 5,
-            "escalation_index": 30.9
+            "escalation_index": 30.1
         },
         {
             "date": "2026-08-07",
-            "volume": 39,
+            "volume": 41,
             "avg_sentiment": 0.04,
             "fear_count": 4,
-            "escalation_index": 25.3
+            "escalation_index": 26.3
         },
         {
             "date": "2026-08-08",
-            "volume": 33,
-            "avg_sentiment": -0.02,
+            "volume": 30,
+            "avg_sentiment": -0.01,
             "fear_count": 2,
-            "escalation_index": 21.3
+            "escalation_index": 19.7
         },
         {
             "date": "2026-08-09",
-            "volume": 50,
-            "avg_sentiment": -0.0,
+            "volume": 51,
+            "avg_sentiment": -0.01,
             "fear_count": 4,
-            "escalation_index": 33.1
+            "escalation_index": 34.1
         },
         {
             "date": "2026-08-10",
-            "volume": 35,
+            "volume": 36,
             "avg_sentiment": -0.05,
             "fear_count": 2,
-            "escalation_index": 24.1
+            "escalation_index": 24.5
         },
         {
             "date": "2026-08-11",
-            "volume": 43,
-            "avg_sentiment": 0.03,
+            "volume": 39,
+            "avg_sentiment": 0.02,
             "fear_count": 4,
-            "escalation_index": 28.0
+            "escalation_index": 26.5
         },
         {
             "date": "2026-08-12",
             "volume": 19,
-            "avg_sentiment": -0.09,
+            "avg_sentiment": -0.02,
             "fear_count": 1,
-            "escalation_index": 15.9
+            "escalation_index": 12.7
         },
         {
             "date": "2026-08-13",
-            "volume": 55,
-            "avg_sentiment": -0.02,
-            "fear_count": 10,
-            "escalation_index": 48.3
+            "volume": 52,
+            "avg_sentiment": -0.01,
+            "fear_count": 7,
+            "escalation_index": 40.4
+        },
+        {
+            "date": "2026-08-14",
+            "volume": 30,
+            "avg_sentiment": 0.01,
+            "fear_count": 5,
+            "escalation_index": 24.5
         },
         {
             "date": "2026-08-15",
-            "volume": 38,
-            "avg_sentiment": 0.02,
-            "fear_count": 5,
-            "escalation_index": 28.0
+            "volume": 10,
+            "avg_sentiment": 0.04,
+            "fear_count": 0,
+            "escalation_index": 2.8
         },
         {
             "date": "2026-08-16",
             "volume": 32,
-            "avg_sentiment": -0.03,
+            "avg_sentiment": -0.02,
             "fear_count": 4,
-            "escalation_index": 25.7
+            "escalation_index": 24.9
         },
         {
             "date": "2026-08-17",
-            "volume": 56,
-            "avg_sentiment": -0.03,
-            "fear_count": 7,
-            "escalation_index": 43.3
+            "volume": 59,
+            "avg_sentiment": -0.04,
+            "fear_count": 8,
+            "escalation_index": 47.4
         },
         {
             "date": "2026-08-18",
-            "volume": 41,
-            "avg_sentiment": -0.01,
+            "volume": 38,
+            "avg_sentiment": -0.02,
             "fear_count": 5,
-            "escalation_index": 31.2
+            "escalation_index": 29.8
         },
         {
             "date": "2026-08-19",
@@ -1197,59 +1225,59 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-08-20",
-            "volume": 17,
-            "avg_sentiment": -0.05,
+            "volume": 16,
+            "avg_sentiment": -0.06,
             "fear_count": 1,
-            "escalation_index": 13.2
+            "escalation_index": 12.9
         },
         {
             "date": "2026-08-21",
-            "volume": 10,
-            "avg_sentiment": -0.08,
+            "volume": 9,
+            "avg_sentiment": -0.09,
             "fear_count": 0,
-            "escalation_index": 8.9
+            "escalation_index": 8.8
         },
         {
             "date": "2026-08-22",
-            "volume": 13,
+            "volume": 14,
             "avg_sentiment": 0.09,
             "fear_count": 5,
-            "escalation_index": 11.8
+            "escalation_index": 12.7
         },
         {
             "date": "2026-08-23",
-            "volume": 26,
-            "avg_sentiment": -0.06,
+            "volume": 28,
+            "avg_sentiment": -0.03,
             "fear_count": 5,
-            "escalation_index": 25.8
+            "escalation_index": 25.7
         },
         {
             "date": "2026-08-24",
-            "volume": 31,
-            "avg_sentiment": 0.07,
+            "volume": 27,
+            "avg_sentiment": 0.05,
             "fear_count": 4,
-            "escalation_index": 20.2
+            "escalation_index": 19.1
         },
         {
             "date": "2026-08-25",
-            "volume": 45,
+            "volume": 44,
             "avg_sentiment": -0.03,
             "fear_count": 5,
-            "escalation_index": 33.8
+            "escalation_index": 33.3
         },
         {
             "date": "2026-08-26",
-            "volume": 35,
-            "avg_sentiment": -0.01,
+            "volume": 36,
+            "avg_sentiment": -0.02,
             "fear_count": 7,
-            "escalation_index": 32.1
+            "escalation_index": 32.8
         },
         {
             "date": "2026-08-27",
-            "volume": 26,
-            "avg_sentiment": -0.06,
+            "volume": 25,
+            "avg_sentiment": -0.05,
             "fear_count": 5,
-            "escalation_index": 26.2
+            "escalation_index": 25.1
         },
         {
             "date": "2026-08-28",
@@ -1274,59 +1302,59 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-08-31",
-            "volume": 33,
+            "volume": 34,
             "avg_sentiment": -0.03,
-            "fear_count": 9,
-            "escalation_index": 36.1
+            "fear_count": 11,
+            "escalation_index": 40.6
         },
         {
             "date": "2026-09-01",
-            "volume": 30,
-            "avg_sentiment": 0.05,
-            "fear_count": 8,
-            "escalation_index": 28.5
+            "volume": 28,
+            "avg_sentiment": 0.07,
+            "fear_count": 6,
+            "escalation_index": 22.7
         },
         {
             "date": "2026-09-02",
             "volume": 19,
-            "avg_sentiment": 0.01,
-            "fear_count": 2,
-            "escalation_index": 13.1
+            "avg_sentiment": -0.01,
+            "fear_count": 3,
+            "escalation_index": 16.1
         },
         {
             "date": "2026-09-03",
-            "volume": 11,
+            "volume": 13,
             "avg_sentiment": 0.01,
-            "fear_count": 1,
-            "escalation_index": 6.8
+            "fear_count": 2,
+            "escalation_index": 9.9
         },
         {
             "date": "2026-09-04",
-            "volume": 7,
-            "avg_sentiment": 0.0,
+            "volume": 6,
+            "avg_sentiment": -0.02,
             "fear_count": 1,
-            "escalation_index": 5.5
+            "escalation_index": 6.2
         },
         {
             "date": "2026-09-05",
-            "volume": 16,
-            "avg_sentiment": 0.04,
+            "volume": 17,
+            "avg_sentiment": 0.03,
             "fear_count": 2,
-            "escalation_index": 10.2
+            "escalation_index": 10.8
         },
         {
             "date": "2026-09-06",
-            "volume": 28,
+            "volume": 29,
             "avg_sentiment": 0.04,
             "fear_count": 3,
-            "escalation_index": 17.8
+            "escalation_index": 18.5
         },
         {
             "date": "2026-09-07",
             "volume": 28,
             "avg_sentiment": -0.03,
             "fear_count": 3,
-            "escalation_index": 21.4
+            "escalation_index": 21.6
         },
         {
             "date": "2026-09-08",
@@ -1337,17 +1365,17 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-09-09",
-            "volume": 21,
-            "avg_sentiment": -0.03,
+            "volume": 20,
+            "avg_sentiment": 0.01,
             "fear_count": 5,
-            "escalation_index": 21.8
+            "escalation_index": 19.7
         },
         {
             "date": "2026-09-10",
-            "volume": 20,
-            "avg_sentiment": -0.02,
+            "volume": 22,
+            "avg_sentiment": -0.05,
             "fear_count": 2,
-            "escalation_index": 15.0
+            "escalation_index": 17.4
         },
         {
             "date": "2026-09-11",
@@ -1358,10 +1386,10 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-09-12",
-            "volume": 15,
-            "avg_sentiment": 0.03,
+            "volume": 14,
+            "avg_sentiment": 0.04,
             "fear_count": 2,
-            "escalation_index": 9.9
+            "escalation_index": 9.2
         },
         {
             "date": "2026-09-13",
@@ -1379,10 +1407,10 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-09-15",
-            "volume": 20,
+            "volume": 19,
             "avg_sentiment": -0.01,
             "fear_count": 6,
-            "escalation_index": 22.3
+            "escalation_index": 21.9
         },
         {
             "date": "2026-09-16",
@@ -1395,8 +1423,8 @@ const HORMUZ_DATA = {
             "date": "2026-09-17",
             "volume": 33,
             "avg_sentiment": -0.05,
-            "fear_count": 5,
-            "escalation_index": 28.8
+            "fear_count": 4,
+            "escalation_index": 26.8
         },
         {
             "date": "2026-09-18",
@@ -1407,122 +1435,115 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-09-19",
-            "volume": 15,
-            "avg_sentiment": -0.0,
+            "volume": 14,
+            "avg_sentiment": 0.0,
             "fear_count": 3,
-            "escalation_index": 13.7
+            "escalation_index": 12.8
         },
         {
             "date": "2026-09-20",
-            "volume": 25,
-            "avg_sentiment": -0.1,
+            "volume": 26,
+            "avg_sentiment": -0.11,
             "fear_count": 5,
-            "escalation_index": 27.7
+            "escalation_index": 28.4
         },
         {
             "date": "2026-09-21",
             "volume": 47,
             "avg_sentiment": 0.01,
             "fear_count": 2,
-            "escalation_index": 27.1
+            "escalation_index": 27.0
         },
         {
             "date": "2026-09-22",
-            "volume": 40,
-            "avg_sentiment": -0.01,
+            "volume": 37,
+            "avg_sentiment": -0.03,
             "fear_count": 7,
-            "escalation_index": 34.7
+            "escalation_index": 33.9
         },
         {
             "date": "2026-09-23",
-            "volume": 37,
+            "volume": 34,
             "avg_sentiment": -0.06,
             "fear_count": 6,
-            "escalation_index": 33.4
+            "escalation_index": 32.2
         },
         {
             "date": "2026-09-24",
             "volume": 47,
             "avg_sentiment": -0.03,
             "fear_count": 5,
-            "escalation_index": 35.0
+            "escalation_index": 35.1
         },
         {
             "date": "2026-09-25",
             "volume": 50,
             "avg_sentiment": 0.02,
             "fear_count": 2,
-            "escalation_index": 28.0
+            "escalation_index": 28.2
         },
         {
             "date": "2026-09-26",
-            "volume": 34,
-            "avg_sentiment": -0.0,
-            "fear_count": 4,
-            "escalation_index": 25.1
-        },
-        {
-            "date": "2026-09-27",
-            "volume": 39,
-            "avg_sentiment": -0.01,
-            "fear_count": 7,
-            "escalation_index": 33.8
-        },
-        {
-            "date": "2026-09-28",
-            "volume": 35,
-            "avg_sentiment": 0.05,
-            "fear_count": 6,
-            "escalation_index": 27.2
-        },
-        {
-            "date": "2026-09-29",
-            "volume": 24,
-            "avg_sentiment": -0.02,
-            "fear_count": 4,
-            "escalation_index": 20.8
-        },
-        {
-            "date": "2026-09-30",
-            "volume": 22,
-            "avg_sentiment": -0.03,
-            "fear_count": 3,
-            "escalation_index": 18.6
-        },
-        {
-            "date": "2026-10-01",
-            "volume": 30,
-            "avg_sentiment": -0.02,
-            "fear_count": 4,
-            "escalation_index": 23.9
-        },
-        {
-            "date": "2026-10-02",
-            "volume": 8,
-            "avg_sentiment": -0.11,
-            "fear_count": 0,
-            "escalation_index": 9.5
-        },
-        {
-            "date": "2026-10-03",
-            "volume": 28,
-            "avg_sentiment": -0.03,
+            "volume": 32,
+            "avg_sentiment": 0.01,
             "fear_count": 4,
             "escalation_index": 23.6
         },
         {
+            "date": "2026-09-27",
+            "volume": 38,
+            "avg_sentiment": -0.0,
+            "fear_count": 5,
+            "escalation_index": 29.2
+        },
+        {
+            "date": "2026-09-28",
+            "volume": 35,
+            "avg_sentiment": 0.07,
+            "fear_count": 5,
+            "escalation_index": 24.2
+        },
+        {
+            "date": "2026-09-29",
+            "volume": 23,
+            "avg_sentiment": -0.02,
+            "fear_count": 4,
+            "escalation_index": 20.7
+        },
+        {
+            "date": "2026-10-01",
+            "volume": 49,
+            "avg_sentiment": -0.01,
+            "fear_count": 6,
+            "escalation_index": 37.1
+        },
+        {
+            "date": "2026-10-02",
+            "volume": 7,
+            "avg_sentiment": -0.12,
+            "fear_count": 0,
+            "escalation_index": 9.4
+        },
+        {
+            "date": "2026-10-03",
+            "volume": 27,
+            "avg_sentiment": -0.04,
+            "fear_count": 3,
+            "escalation_index": 21.4
+        },
+        {
             "date": "2026-10-04",
             "volume": 38,
-            "avg_sentiment": 0.09,
-            "fear_count": 6,
-            "escalation_index": 26.4
+            "avg_sentiment": 0.08,
+            "fear_count": 7,
+            "escalation_index": 29.0
         },
         {
             "date": "2026-10-05",
             "volume": 26,
             "avg_sentiment": -0.07,
-            "fear_count": 5,
-            "escalation_index": 26.3
+            "fear_count": 3,
+            "escalation_index": 22.3
         },
         {
             "date": "2026-10-06",
@@ -1533,22 +1554,22 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-10-07",
-            "volume": 39,
+            "volume": 38,
             "avg_sentiment": 0.05,
             "fear_count": 5,
-            "escalation_index": 26.8
+            "escalation_index": 26.7
         },
         {
             "date": "2026-10-08",
             "volume": 20,
             "avg_sentiment": -0.04,
             "fear_count": 0,
-            "escalation_index": 11.8
+            "escalation_index": 12.1
         },
         {
             "date": "2026-10-09",
-            "volume": 8,
-            "avg_sentiment": 0.13,
+            "volume": 7,
+            "avg_sentiment": 0.14,
             "fear_count": 1,
             "escalation_index": 0
         },
@@ -1564,28 +1585,28 @@ const HORMUZ_DATA = {
             "volume": 27,
             "avg_sentiment": -0.03,
             "fear_count": 7,
-            "escalation_index": 29.0
+            "escalation_index": 29.2
         },
         {
             "date": "2026-10-12",
-            "volume": 24,
+            "volume": 25,
             "avg_sentiment": 0.03,
             "fear_count": 7,
-            "escalation_index": 24.6
+            "escalation_index": 25.1
         },
         {
             "date": "2026-10-13",
-            "volume": 39,
+            "volume": 43,
             "avg_sentiment": -0.02,
-            "fear_count": 7,
-            "escalation_index": 34.3
+            "fear_count": 8,
+            "escalation_index": 38.3
         },
         {
             "date": "2026-10-14",
-            "volume": 31,
+            "volume": 27,
             "avg_sentiment": -0.02,
-            "fear_count": 3,
-            "escalation_index": 22.6
+            "fear_count": 1,
+            "escalation_index": 16.3
         },
         {
             "date": "2026-10-15",
@@ -1596,17 +1617,17 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-10-16",
-            "volume": 20,
-            "avg_sentiment": 0.0,
+            "volume": 22,
+            "avg_sentiment": 0.02,
             "fear_count": 2,
-            "escalation_index": 14.0
+            "escalation_index": 13.9
         },
         {
             "date": "2026-10-17",
-            "volume": 13,
+            "volume": 14,
             "avg_sentiment": -0.03,
-            "fear_count": 5,
-            "escalation_index": 18.1
+            "fear_count": 6,
+            "escalation_index": 20.3
         },
         {
             "date": "2026-10-18",
@@ -1617,31 +1638,31 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-10-19",
-            "volume": 21,
+            "volume": 19,
             "avg_sentiment": 0.08,
             "fear_count": 2,
-            "escalation_index": 10.7
+            "escalation_index": 9.3
         },
         {
             "date": "2026-10-20",
-            "volume": 24,
-            "avg_sentiment": 0.03,
+            "volume": 25,
+            "avg_sentiment": 0.04,
             "fear_count": 7,
-            "escalation_index": 24.6
+            "escalation_index": 24.5
         },
         {
             "date": "2026-10-21",
-            "volume": 31,
-            "avg_sentiment": 0.0,
-            "fear_count": 2,
-            "escalation_index": 19.4
+            "volume": 33,
+            "avg_sentiment": 0.01,
+            "fear_count": 3,
+            "escalation_index": 22.2
         },
         {
             "date": "2026-10-22",
             "volume": 14,
             "avg_sentiment": 0.05,
-            "fear_count": 4,
-            "escalation_index": 12.3
+            "fear_count": 3,
+            "escalation_index": 10.7
         },
         {
             "date": "2026-10-23",
@@ -1652,10 +1673,10 @@ const HORMUZ_DATA = {
         },
         {
             "date": "2026-10-24",
-            "volume": 19,
+            "volume": 20,
             "avg_sentiment": 0.03,
-            "fear_count": 4,
-            "escalation_index": 16.0
+            "fear_count": 5,
+            "escalation_index": 18.3
         },
         {
             "date": "2026-10-25",
@@ -1665,668 +1686,619 @@ const HORMUZ_DATA = {
             "escalation_index": 18.5
         },
         {
-            "date": "2026-10-26",
-            "volume": 13,
-            "avg_sentiment": 0.09,
-            "fear_count": 1,
-            "escalation_index": 4.0
-        },
-        {
             "date": "2026-10-27",
-            "volume": 11,
-            "avg_sentiment": 0.0,
-            "fear_count": 0,
-            "escalation_index": 5.4
+            "volume": 23,
+            "avg_sentiment": 0.07,
+            "fear_count": 1,
+            "escalation_index": 10.2
         },
         {
             "date": "2026-10-28",
-            "volume": 14,
+            "volume": 13,
             "avg_sentiment": 0.02,
             "fear_count": 3,
-            "escalation_index": 12.2
+            "escalation_index": 11.6
         },
         {
             "date": "2026-10-29",
-            "volume": 89,
-            "avg_sentiment": 0.01,
-            "fear_count": 20,
-            "escalation_index": 84.2
+            "volume": 35,
+            "avg_sentiment": 0.0,
+            "fear_count": 16,
+            "escalation_index": 49.4
         },
         {
             "date": "2026-10-30",
-            "volume": 35,
+            "volume": 78,
             "avg_sentiment": 0.03,
-            "fear_count": 6,
-            "escalation_index": 28.0
+            "fear_count": 13,
+            "escalation_index": 63.7
         },
         {
             "date": "2026-10-31",
             "volume": 72,
-            "avg_sentiment": 0.04,
-            "fear_count": 14,
-            "escalation_index": 62.1
+            "avg_sentiment": 0.03,
+            "fear_count": 15,
+            "escalation_index": 64.6
         },
         {
             "date": "2026-11-01",
-            "volume": 73,
-            "avg_sentiment": 0.01,
+            "volume": 76,
+            "avg_sentiment": 0.02,
             "fear_count": 4,
-            "escalation_index": 43.8
+            "escalation_index": 44.8
         },
         {
             "date": "2026-11-02",
-            "volume": 73,
-            "avg_sentiment": 0.04,
+            "volume": 77,
+            "avg_sentiment": 0.03,
             "fear_count": 10,
-            "escalation_index": 54.7
+            "escalation_index": 57.0
         },
         {
             "date": "2026-11-03",
-            "volume": 41,
-            "avg_sentiment": -0.0,
+            "volume": 38,
+            "avg_sentiment": 0.02,
             "fear_count": 7,
-            "escalation_index": 34.5
+            "escalation_index": 31.9
         },
         {
             "date": "2026-11-04",
             "volume": 72,
             "avg_sentiment": 0.06,
             "fear_count": 7,
-            "escalation_index": 46.9
+            "escalation_index": 47.2
         },
         {
             "date": "2026-11-05",
-            "volume": 41,
+            "volume": 42,
             "avg_sentiment": 0.05,
             "fear_count": 6,
-            "escalation_index": 30.1
+            "escalation_index": 30.6
         },
         {
             "date": "2026-11-06",
-            "volume": 60,
-            "avg_sentiment": 0.01,
+            "volume": 59,
+            "avg_sentiment": 0.02,
             "fear_count": 11,
-            "escalation_index": 51.4
+            "escalation_index": 50.4
         },
         {
             "date": "2026-11-07",
-            "volume": 66,
-            "avg_sentiment": -0.02,
+            "volume": 65,
+            "avg_sentiment": -0.01,
             "fear_count": 9,
-            "escalation_index": 51.8
+            "escalation_index": 51.2
         },
         {
             "date": "2026-11-08",
-            "volume": 56,
+            "volume": 55,
             "avg_sentiment": -0.02,
             "fear_count": 7,
-            "escalation_index": 43.0
+            "escalation_index": 42.4
         },
         {
             "date": "2026-11-09",
-            "volume": 55,
-            "avg_sentiment": 0.02,
+            "volume": 56,
+            "avg_sentiment": 0.01,
             "fear_count": 10,
-            "escalation_index": 46.5
+            "escalation_index": 47.6
         },
         {
             "date": "2026-11-10",
             "volume": 59,
             "avg_sentiment": -0.01,
             "fear_count": 10,
-            "escalation_index": 50.0
+            "escalation_index": 50.1
         },
         {
             "date": "2026-11-11",
             "volume": 47,
             "avg_sentiment": -0.01,
             "fear_count": 2,
-            "escalation_index": 28.0
+            "escalation_index": 27.9
         },
         {
             "date": "2026-11-12",
             "volume": 58,
             "avg_sentiment": 0.03,
-            "fear_count": 12,
-            "escalation_index": 51.6
+            "fear_count": 11,
+            "escalation_index": 49.7
         },
         {
             "date": "2026-11-13",
             "volume": 44,
-            "avg_sentiment": 0.01,
-            "fear_count": 6,
-            "escalation_index": 33.7
+            "avg_sentiment": 0.02,
+            "fear_count": 8,
+            "escalation_index": 36.9
         },
         {
             "date": "2026-11-14",
             "volume": 63,
-            "avg_sentiment": 0.02,
-            "fear_count": 8,
-            "escalation_index": 46.3
+            "avg_sentiment": 0.03,
+            "fear_count": 6,
+            "escalation_index": 42.1
         },
         {
             "date": "2026-11-15",
-            "volume": 70,
-            "avg_sentiment": 0.0,
+            "volume": 71,
+            "avg_sentiment": -0.01,
             "fear_count": 9,
-            "escalation_index": 52.9
+            "escalation_index": 53.9
         },
         {
             "date": "2026-11-16",
-            "volume": 69,
+            "volume": 70,
             "avg_sentiment": -0.02,
-            "fear_count": 12,
-            "escalation_index": 59.5
+            "fear_count": 13,
+            "escalation_index": 62.1
         },
         {
             "date": "2026-11-17",
-            "volume": 51,
-            "avg_sentiment": -0.09,
-            "fear_count": 13,
-            "escalation_index": 56.0
+            "volume": 50,
+            "avg_sentiment": -0.08,
+            "fear_count": 12,
+            "escalation_index": 52.9
         },
         {
             "date": "2026-11-18",
-            "volume": 69,
-            "avg_sentiment": -0.0,
-            "fear_count": 19,
-            "escalation_index": 72.5
+            "volume": 68,
+            "avg_sentiment": -0.01,
+            "fear_count": 20,
+            "escalation_index": 74.4
         },
         {
             "date": "2026-11-19",
-            "volume": 41,
-            "avg_sentiment": 0.03,
+            "volume": 43,
+            "avg_sentiment": 0.04,
             "fear_count": 14,
-            "escalation_index": 47.2
+            "escalation_index": 47.6
         },
         {
             "date": "2026-11-20",
-            "volume": 67,
+            "volume": 66,
             "avg_sentiment": 0.01,
-            "fear_count": 12,
-            "escalation_index": 56.9
+            "fear_count": 11,
+            "escalation_index": 54.5
         },
         {
             "date": "2026-11-21",
-            "volume": 38,
-            "avg_sentiment": 0.05,
+            "volume": 37,
+            "avg_sentiment": 0.04,
             "fear_count": 7,
-            "escalation_index": 30.3
+            "escalation_index": 30.5
         },
         {
             "date": "2026-11-22",
             "volume": 63,
             "avg_sentiment": 0.04,
-            "fear_count": 11,
-            "escalation_index": 51.5
+            "fear_count": 12,
+            "escalation_index": 53.6
         },
         {
             "date": "2026-11-23",
-            "volume": 59,
-            "avg_sentiment": 0.04,
-            "fear_count": 6,
-            "escalation_index": 39.4
+            "volume": 60,
+            "avg_sentiment": 0.03,
+            "fear_count": 5,
+            "escalation_index": 38.5
         },
         {
             "date": "2026-11-24",
-            "volume": 41,
-            "avg_sentiment": 0.03,
-            "fear_count": 8,
-            "escalation_index": 34.8
+            "volume": 43,
+            "avg_sentiment": 0.04,
+            "fear_count": 9,
+            "escalation_index": 37.6
         },
         {
             "date": "2026-11-25",
-            "volume": 62,
+            "volume": 61,
             "avg_sentiment": -0.02,
-            "fear_count": 10,
-            "escalation_index": 52.1
+            "fear_count": 9,
+            "escalation_index": 49.7
         },
         {
             "date": "2026-11-26",
             "volume": 64,
             "avg_sentiment": -0.05,
-            "fear_count": 14,
-            "escalation_index": 62.6
+            "fear_count": 13,
+            "escalation_index": 60.6
         },
         {
             "date": "2026-11-27",
             "volume": 49,
-            "avg_sentiment": -0.01,
-            "fear_count": 10,
-            "escalation_index": 45.2
+            "avg_sentiment": -0.0,
+            "fear_count": 9,
+            "escalation_index": 42.7
         },
         {
             "date": "2026-11-28",
-            "volume": 59,
+            "volume": 58,
             "avg_sentiment": 0.01,
             "fear_count": 5,
-            "escalation_index": 38.9
+            "escalation_index": 38.4
         },
         {
             "date": "2026-11-29",
             "volume": 59,
-            "avg_sentiment": 0.0,
-            "fear_count": 9,
-            "escalation_index": 47.3
-        },
-        {
-            "date": "2026-11-30",
-            "volume": 60,
-            "avg_sentiment": 0.0,
-            "fear_count": 5,
-            "escalation_index": 39.8
-        },
-        {
-            "date": "2026-12-01",
-            "volume": 57,
             "avg_sentiment": -0.0,
-            "fear_count": 5,
-            "escalation_index": 38.6
-        },
-        {
-            "date": "2026-12-02",
-            "volume": 52,
-            "avg_sentiment": 0.07,
-            "fear_count": 10,
-            "escalation_index": 42.6
-        },
-        {
-            "date": "2026-12-03",
-            "volume": 69,
-            "avg_sentiment": -0.02,
-            "fear_count": 5,
+            "fear_count": 8,
             "escalation_index": 45.6
         },
         {
-            "date": "2026-12-04",
-            "volume": 61,
-            "avg_sentiment": 0.04,
-            "fear_count": 6,
-            "escalation_index": 40.4
+            "date": "2026-11-30",
+            "volume": 58,
+            "avg_sentiment": 0.01,
+            "fear_count": 5,
+            "escalation_index": 38.4
+        },
+        {
+            "date": "2026-12-01",
+            "volume": 59,
+            "avg_sentiment": 0.01,
+            "fear_count": 5,
+            "escalation_index": 39.1
+        },
+        {
+            "date": "2026-12-02",
+            "volume": 50,
+            "avg_sentiment": 0.06,
+            "fear_count": 10,
+            "escalation_index": 41.8
+        },
+        {
+            "date": "2026-12-03",
+            "volume": 72,
+            "avg_sentiment": -0.01,
+            "fear_count": 4,
+            "escalation_index": 44.5
         },
         {
             "date": "2026-12-05",
-            "volume": 46,
-            "avg_sentiment": 0.04,
-            "fear_count": 0,
-            "escalation_index": 20.8
+            "volume": 97,
+            "avg_sentiment": 0.05,
+            "fear_count": 6,
+            "escalation_index": 58.2
         },
         {
             "date": "2026-12-06",
-            "volume": 58,
-            "avg_sentiment": 0.03,
+            "volume": 65,
+            "avg_sentiment": 0.04,
             "fear_count": 11,
-            "escalation_index": 49.7
+            "escalation_index": 52.4
         },
         {
             "date": "2026-12-07",
-            "volume": 49,
+            "volume": 50,
             "avg_sentiment": 0.01,
             "fear_count": 14,
-            "escalation_index": 52.0
+            "escalation_index": 52.7
         },
         {
             "date": "2026-12-08",
-            "volume": 65,
+            "volume": 56,
             "avg_sentiment": -0.03,
-            "fear_count": 13,
-            "escalation_index": 60.1
+            "fear_count": 17,
+            "escalation_index": 63.5
         },
         {
             "date": "2026-12-09",
-            "volume": 54,
-            "avg_sentiment": 0.07,
-            "fear_count": 13,
-            "escalation_index": 49.7
+            "volume": 60,
+            "avg_sentiment": 0.04,
+            "fear_count": 14,
+            "escalation_index": 56.2
         },
         {
             "date": "2026-12-10",
-            "volume": 54,
-            "avg_sentiment": 0.05,
+            "volume": 56,
+            "avg_sentiment": 0.06,
             "fear_count": 6,
-            "escalation_index": 36.3
-        },
-        {
-            "date": "2026-12-11",
-            "volume": 41,
-            "avg_sentiment": 0.02,
-            "fear_count": 8,
-            "escalation_index": 35.6
+            "escalation_index": 37.2
         },
         {
             "date": "2026-12-12",
-            "volume": 67,
-            "avg_sentiment": 0.06,
-            "fear_count": 7,
-            "escalation_index": 44.6
-        },
-        {
-            "date": "2026-12-13",
-            "volume": 51,
-            "avg_sentiment": -0.0,
-            "fear_count": 13,
-            "escalation_index": 51.6
+            "volume": 97,
+            "avg_sentiment": 0.04,
+            "fear_count": 11,
+            "escalation_index": 68.3
         },
         {
             "date": "2026-12-14",
-            "volume": 50,
-            "avg_sentiment": -0.01,
-            "fear_count": 3,
-            "escalation_index": 31.4
-        },
-        {
-            "date": "2026-12-15",
-            "volume": 58,
-            "avg_sentiment": 0.03,
-            "fear_count": 10,
-            "escalation_index": 47.7
-        },
-        {
-            "date": "2026-12-16",
-            "volume": 73,
-            "avg_sentiment": 0.03,
-            "fear_count": 13,
-            "escalation_index": 61.2
+            "volume": 98,
+            "avg_sentiment": -0.0,
+            "fear_count": 11,
+            "escalation_index": 71.2
         },
         {
             "date": "2026-12-17",
-            "volume": 53,
-            "avg_sentiment": 0.06,
-            "fear_count": 10,
-            "escalation_index": 43.4
-        },
-        {
-            "date": "2026-12-18",
-            "volume": 69,
-            "avg_sentiment": 0.08,
-            "fear_count": 13,
-            "escalation_index": 56.5
+            "volume": 97,
+            "avg_sentiment": 0.07,
+            "fear_count": 17,
+            "escalation_index": 79.2
         },
         {
             "date": "2026-12-19",
-            "volume": 66,
+            "volume": 90,
             "avg_sentiment": 0.03,
-            "fear_count": 11,
-            "escalation_index": 53.7
+            "fear_count": 13,
+            "escalation_index": 69.5
         },
         {
             "date": "2026-12-20",
             "volume": 70,
-            "avg_sentiment": 0.04,
-            "fear_count": 16,
-            "escalation_index": 64.8
+            "avg_sentiment": 0.03,
+            "fear_count": 13,
+            "escalation_index": 59.3
         },
         {
             "date": "2026-12-21",
-            "volume": 68,
-            "avg_sentiment": -0.0,
-            "fear_count": 9,
-            "escalation_index": 52.0
+            "volume": 51,
+            "avg_sentiment": 0.04,
+            "fear_count": 6,
+            "escalation_index": 35.6
         },
         {
             "date": "2026-12-22",
-            "volume": 93,
-            "avg_sentiment": 0.02,
-            "fear_count": 14,
-            "escalation_index": 73.4
+            "volume": 77,
+            "avg_sentiment": 0.01,
+            "fear_count": 13,
+            "escalation_index": 64.1
         },
         {
-            "date": "2026-12-23",
-            "volume": 90,
-            "avg_sentiment": 0.12,
-            "fear_count": 7,
-            "escalation_index": 53.1
+            "date": "2026-12-24",
+            "volume": 95,
+            "avg_sentiment": 0.04,
+            "fear_count": 15,
+            "escalation_index": 75.5
         },
         {
             "date": "2026-12-25",
-            "volume": 94,
-            "avg_sentiment": 0.1,
-            "fear_count": 12,
-            "escalation_index": 66.2
+            "volume": 92,
+            "avg_sentiment": 0.08,
+            "fear_count": 17,
+            "escalation_index": 75.8
         },
         {
             "date": "2026-12-26",
-            "volume": 87,
-            "avg_sentiment": 0.08,
-            "fear_count": 8,
-            "escalation_index": 55.5
-        },
-        {
-            "date": "2026-12-27",
-            "volume": 90,
-            "avg_sentiment": 0.08,
-            "fear_count": 13,
-            "escalation_index": 66.9
+            "volume": 73,
+            "avg_sentiment": 0.07,
+            "fear_count": 12,
+            "escalation_index": 57.2
         },
         {
             "date": "2026-12-28",
-            "volume": 95,
+            "volume": 96,
             "avg_sentiment": -0.01,
-            "fear_count": 10,
-            "escalation_index": 68.0
+            "fear_count": 9,
+            "escalation_index": 66.7
         },
         {
             "date": "2026-12-29",
-            "volume": 91,
-            "avg_sentiment": -0.02,
+            "volume": 95,
+            "avg_sentiment": 0.01,
             "fear_count": 12,
-            "escalation_index": 70.5
+            "escalation_index": 71.0
+        },
+        {
+            "date": "2026-12-30",
+            "volume": 93,
+            "avg_sentiment": 0.04,
+            "fear_count": 15,
+            "escalation_index": 74.7
         }
     ],
     "themes": {
-        "Military": 1950,
-        "Economic": 2219,
-        "Diplomatic": 462,
-        "Maritime": 4374
+        "Military": 1918,
+        "Economic": 2131,
+        "Diplomatic": 459,
+        "Maritime": 4294
     },
     "sentiment_summary": {
-        "Positive": 1844,
-        "Negative": 1124,
-        "Neutral": 8168
+        "Positive": 1805,
+        "Negative": 1092,
+        "Neutral": 7991
     },
     "framing": {
-        "Fear & Escalation": 10452,
-        "Diplomacy & Calm": 684
+        "Fear & Escalation": 10211,
+        "Diplomacy & Calm": 677
     },
-    "avg_subjectivity": 21.3,
+    "avg_subjectivity": 21.2,
     "top_words": [
         {
             "text": "trump",
-            "value": 2108
+            "value": 2105
         },
         {
             "text": "tankers",
-            "value": 2092
+            "value": 1942
         },
         {
             "text": "tanker",
-            "value": 1864
+            "value": 1784
         },
         {
             "text": "ships",
-            "value": 1467
+            "value": 1419
         },
         {
             "text": "attacks",
-            "value": 1285
+            "value": 1221
         },
         {
             "text": "prices",
-            "value": 1125
+            "value": 1081
         },
         {
             "text": "mines",
-            "value": 1114
-        },
-        {
-            "text": "near",
-            "value": 1024
-        },
-        {
-            "text": "shipping",
             "value": 1022
         },
         {
+            "text": "shipping",
+            "value": 1002
+        },
+        {
+            "text": "near",
+            "value": 1002
+        },
+        {
             "text": "iranian",
-            "value": 1000
+            "value": 992
         },
         {
             "text": "deal",
-            "value": 991
+            "value": 977
         },
         {
             "text": "fire",
-            "value": 959
+            "value": 927
         },
         {
             "text": "iran’s",
-            "value": 904
+            "value": 894
         },
         {
             "text": "blockade",
-            "value": 864
+            "value": 840
         },
         {
             "text": "strikes",
-            "value": 836
+            "value": 817
         },
         {
             "text": "gulf",
-            "value": 809
-        },
-        {
-            "text": "traffic",
-            "value": 754
-        },
-        {
-            "text": "reopen",
-            "value": 749
+            "value": 781
         },
         {
             "text": "talks",
-            "value": 744
+            "value": 752
         },
         {
-            "text": "east",
-            "value": 725
+            "text": "reopen",
+            "value": 737
+        },
+        {
+            "text": "traffic",
+            "value": 736
+        },
+        {
+            "text": "open",
+            "value": 709
         }
     ],
     "top_bigrams": [
         {
             "phrase": "Middle East",
-            "count": 523
+            "count": 510
         },
         {
             "phrase": "Anadolu Ajansı",
-            "count": 350
-        },
-        {
-            "phrase": "Tankers Mines",
-            "count": 291
+            "count": 345
         },
         {
             "phrase": "Crude Prices",
-            "count": 278
+            "count": 272
+        },
+        {
+            "phrase": "Tankers Mines",
+            "count": 265
         },
         {
             "phrase": "Prices Oilpricecom",
-            "count": 260
+            "count": 248
         }
     ],
     "top_orgs": [
         {
             "name": "Irgc",
-            "count": 333
+            "count": 317
         },
         {
             "name": "Lng",
-            "count": 299
+            "count": 259
         },
         {
             "name": "Un",
-            "count": 235
+            "count": 231
         },
         {
             "name": "Irgc Navy",
-            "count": 132
-        },
-        {
-            "name": "Uae",
-            "count": 101
+            "count": 118
         },
         {
             "name": "Pbs",
+            "count": 100
+        },
+        {
+            "name": "Uae",
             "count": 98
         },
         {
             "name": "Navy",
-            "count": 86
+            "count": 90
         },
         {
             "name": "Npr",
-            "count": 73
-        },
-        {
-            "name": "Centcom",
-            "count": 69
+            "count": 72
         },
         {
             "name": "Eu",
-            "count": 67
+            "count": 63
+        },
+        {
+            "name": "Centcom",
+            "count": 63
         }
     ],
     "top_locations": [
         {
             "name": "Iran",
-            "count": 8880
+            "count": 8801
         },
         {
             "name": "United States",
-            "count": 4766
+            "count": 4722
         },
         {
             "name": "Oman",
-            "count": 572
+            "count": 564
         },
         {
             "name": "China",
-            "count": 297
+            "count": 287
         },
         {
             "name": "Tehran",
-            "count": 289
+            "count": 285
         },
         {
             "name": "Uk",
-            "count": 213
-        },
-        {
-            "name": "Qatar",
-            "count": 181
+            "count": 202
         },
         {
             "name": "India",
             "count": 167
         },
         {
-            "name": "France",
-            "count": 155
+            "name": "Qatar",
+            "count": 165
         },
         {
             "name": "Iraq",
-            "count": 146
+            "count": 152
+        },
+        {
+            "name": "France",
+            "count": 149
         }
     ],
     "network_edges": [
         {
             "source": "Iran",
             "target": "United States",
-            "weight": 1452
+            "weight": 1434
         },
         {
             "source": "Iran",
             "target": "Trump",
-            "weight": 417
+            "weight": 413
         },
         {
             "source": "Trump",
@@ -2336,22 +2308,27 @@ const HORMUZ_DATA = {
         {
             "source": "Iran",
             "target": "Oman",
-            "weight": 186
+            "weight": 184
         },
         {
             "source": "Iran",
             "target": "Tehran",
-            "weight": 88
+            "weight": 84
         },
         {
             "source": "Iran",
             "target": "Irgc",
-            "weight": 75
+            "weight": 77
         },
         {
             "source": "Tehran",
             "target": "United States",
-            "weight": 59
+            "weight": 58
+        },
+        {
+            "source": "Hormuz Strait",
+            "target": "Iran",
+            "weight": 57
         },
         {
             "source": "Iran",
@@ -2361,17 +2338,12 @@ const HORMUZ_DATA = {
         {
             "source": "Iran",
             "target": "Israel",
-            "weight": 55
+            "weight": 54
         },
         {
             "source": "France",
             "target": "Iran",
-            "weight": 54
-        },
-        {
-            "source": "Hormuz Strait",
-            "target": "Iran",
-            "weight": 51
+            "weight": 53
         },
         {
             "source": "Pbs",
@@ -2381,12 +2353,7 @@ const HORMUZ_DATA = {
         {
             "source": "Irgc",
             "target": "United States",
-            "weight": 42
-        },
-        {
-            "source": "Iran",
-            "target": "Qatar",
-            "weight": 42
+            "weight": 48
         },
         {
             "source": "China",
@@ -2394,14 +2361,24 @@ const HORMUZ_DATA = {
             "weight": 39
         },
         {
+            "source": "Iran",
+            "target": "Qatar",
+            "weight": 39
+        },
+        {
             "source": "Oman",
             "target": "United States",
-            "weight": 39
+            "weight": 38
         },
         {
             "source": "Iran",
             "target": "Npr",
-            "weight": 38
+            "weight": 33
+        },
+        {
+            "source": "India",
+            "target": "Iran",
+            "weight": 33
         },
         {
             "source": "Iran",
@@ -2419,7 +2396,7 @@ const HORMUZ_DATA = {
             "weight": 32
         },
         {
-            "source": "Israel",
+            "source": "China",
             "target": "United States",
             "weight": 31
         },
@@ -2429,9 +2406,9 @@ const HORMUZ_DATA = {
             "weight": 31
         },
         {
-            "source": "India",
-            "target": "Iran",
-            "weight": 29
+            "source": "Israel",
+            "target": "United States",
+            "weight": 30
         },
         {
             "source": "Hormuz Strait",
@@ -2444,14 +2421,9 @@ const HORMUZ_DATA = {
             "weight": 28
         },
         {
-            "source": "China",
-            "target": "United States",
-            "weight": 28
-        },
-        {
             "source": "Iran",
             "target": "Navy",
-            "weight": 26
+            "weight": 25
         },
         {
             "source": "Npr",
@@ -2459,37 +2431,22 @@ const HORMUZ_DATA = {
             "weight": 25
         },
         {
-            "source": "Qatar",
-            "target": "United States",
-            "weight": 24
-        },
-        {
             "source": "Iran",
-            "target": "Uk",
+            "target": "Revolutionary Guard",
             "weight": 23
         },
         {
-            "source": "Iran",
-            "target": "Lng",
-            "weight": 22
-        },
-        {
-            "source": "Iran",
-            "target": "Revolutionary Guard",
+            "source": "Qatar",
+            "target": "United States",
             "weight": 21
         },
         {
             "source": "Iran",
-            "target": "Pakistan",
+            "target": "Uk",
             "weight": 20
         },
         {
             "source": "Pbs",
-            "target": "Trump",
-            "weight": 20
-        },
-        {
-            "source": "Oman",
             "target": "Trump",
             "weight": 20
         },
@@ -2499,28 +2456,48 @@ const HORMUZ_DATA = {
             "weight": 19
         },
         {
-            "source": "Tehran",
-            "target": "Trump",
-            "weight": 18
+            "source": "Iran",
+            "target": "Pakistan",
+            "weight": 19
         },
         {
-            "source": "Iran",
-            "target": "Irgc Navy",
-            "weight": 18
+            "source": "Oman",
+            "target": "Trump",
+            "weight": 19
         },
         {
             "source": "Bahrain",
             "target": "Iran",
+            "weight": 19
+        },
+        {
+            "source": "Tehran",
+            "target": "Trump",
             "weight": 17
         },
         {
-            "source": "Lng",
-            "target": "Qatar",
+            "source": "Iran",
+            "target": "Lng",
+            "weight": 17
+        },
+        {
+            "source": "Iran",
+            "target": "Kuwait",
             "weight": 17
         },
         {
             "source": "Hormuz Strait",
             "target": "Trump",
+            "weight": 16
+        },
+        {
+            "source": "Iran",
+            "target": "Irgc Navy",
+            "weight": 16
+        },
+        {
+            "source": "Lng",
+            "target": "Qatar",
             "weight": 16
         },
         {
@@ -2534,23 +2511,13 @@ const HORMUZ_DATA = {
             "weight": 15
         },
         {
-            "source": "China",
-            "target": "Russia",
+            "source": "Bahrain",
+            "target": "United States",
             "weight": 15
         },
         {
             "source": "Iran",
-            "target": "Washington",
-            "weight": 15
-        },
-        {
-            "source": "Iran",
-            "target": "Kuwait",
-            "weight": 15
-        },
-        {
-            "source": "Araghchi",
-            "target": "Iran",
+            "target": "South Korea",
             "weight": 15
         },
         {
@@ -2559,13 +2526,18 @@ const HORMUZ_DATA = {
             "weight": 14
         },
         {
-            "source": "Iran",
-            "target": "Revolutionary Guards",
+            "source": "Un",
+            "target": "United States",
             "weight": 14
         },
         {
-            "source": "Un",
-            "target": "United States",
+            "source": "Nato",
+            "target": "Trump",
+            "weight": 14
+        },
+        {
+            "source": "China",
+            "target": "Russia",
             "weight": 14
         }
     ],
@@ -2577,13 +2549,37 @@ const HORMUZ_DATA = {
                 "iran",
                 "says",
                 "ships",
+                "tanker",
                 "war",
-                "news",
-                "shipping"
+                "news"
             ]
         },
         {
             "cluster": 1,
+            "keywords": [
+                "oil",
+                "prices",
+                "strait",
+                "tanker",
+                "iran",
+                "crude",
+                "attacks"
+            ]
+        },
+        {
+            "cluster": 2,
+            "keywords": [
+                "tankers",
+                "mines",
+                "hit",
+                "says",
+                "oil",
+                "strait",
+                "iran"
+            ]
+        },
+        {
+            "cluster": 3,
             "keywords": [
                 "trump",
                 "strait",
@@ -2593,134 +2589,110 @@ const HORMUZ_DATA = {
                 "open",
                 "blockade"
             ]
-        },
-        {
-            "cluster": 2,
-            "keywords": [
-                "oil",
-                "tanker",
-                "strait",
-                "prices",
-                "iran",
-                "crude",
-                "attacks"
-            ]
-        },
-        {
-            "cluster": 3,
-            "keywords": [
-                "tankers",
-                "mines",
-                "hit",
-                "oil",
-                "says",
-                "strait",
-                "iran"
-            ]
         }
     ],
     "media_bias": [
         {
             "source": "Reuters",
-            "count": 548,
+            "count": 540,
             "avg_sentiment": 0.01,
-            "avg_fear": 0.13
+            "avg_fear": 0.14
         },
         {
             "source": "Al Jazeera",
-            "count": 446,
+            "count": 448,
             "avg_sentiment": 0.02,
-            "avg_fear": 0.18
+            "avg_fear": 0.19
         },
         {
             "source": "CNBC",
-            "count": 362,
+            "count": 361,
             "avg_sentiment": -0.0,
             "avg_fear": 0.16
         },
         {
             "source": "Anadolu Ajansı",
-            "count": 350,
-            "avg_sentiment": 0.04,
-            "avg_fear": 0.07
+            "count": 345,
+            "avg_sentiment": 0.03,
+            "avg_fear": 0.06
         },
         {
             "source": "Crude Oil Prices Today | OilPrice.com",
-            "count": 260,
+            "count": 248,
             "avg_sentiment": -0.46,
-            "avg_fear": 0.18
-        },
-        {
-            "source": "Bloomberg.com",
-            "count": 215,
-            "avg_sentiment": 0.01,
-            "avg_fear": 0.1
+            "avg_fear": 0.16
         },
         {
             "source": "The New York Times",
-            "count": 205,
+            "count": 198,
             "avg_sentiment": 0.09,
-            "avg_fear": 0.18
+            "avg_fear": 0.17
+        },
+        {
+            "source": "Bloomberg.com",
+            "count": 187,
+            "avg_sentiment": 0.03,
+            "avg_fear": 0.07
         },
         {
             "source": "The Hill",
-            "count": 161,
-            "avg_sentiment": 0.0,
+            "count": 158,
+            "avg_sentiment": 0.01,
             "avg_fear": 0.09
         },
         {
             "source": "The Guardian",
-            "count": 150,
+            "count": 147,
             "avg_sentiment": -0.01,
-            "avg_fear": 0.23
+            "avg_fear": 0.24
         },
         {
             "source": "BBC",
-            "count": 133,
+            "count": 132,
             "avg_sentiment": -0.0,
             "avg_fear": 0.22
         }
     ],
     "quote_analysis": {
         "journalist_sentiment": 0.01,
-        "quote_sentiment": -0.06
+        "quote_sentiment": -0.02
     },
     "geospatial": [
         {
             "name": "Iran",
             "lat": 32.4279,
             "lon": 53.688,
-            "count": 8901
+            "count": 8822
         },
         {
             "name": "United States",
             "lat": 37.0902,
             "lon": -95.7129,
-            "count": 4788
+            "count": 4742
         },
         {
             "name": "Israel",
             "lat": 31.0461,
             "lon": 34.8516,
-            "count": 130
+            "count": 123
         },
         {
             "name": "Uk",
             "lat": 55.3781,
             "lon": -3.436,
-            "count": 244
+            "count": 236
         },
         {
             "name": "Russia",
             "lat": 61.524,
             "lon": 105.3188,
-            "count": 69
+            "count": 65
         },
         {
             "name": "Oman",
             "lat": 21.5126,
             "lon": 55.9233,
-            "count": 572
+            "count": 566
         },
         {
             "name": "Uae",
@@ -2732,25 +2704,25 @@ const HORMUZ_DATA = {
             "name": "China",
             "lat": 35.8617,
             "lon": 104.1954,
-            "count": 297
-        },
-        {
-            "name": "Iraq",
-            "lat": 33.2232,
-            "lon": 43.6793,
-            "count": 148
+            "count": 287
         },
         {
             "name": "Saudi Arabia",
             "lat": 23.8859,
             "lon": 45.0792,
-            "count": 99
+            "count": 91
+        },
+        {
+            "name": "Iraq",
+            "lat": 33.2232,
+            "lon": 43.6793,
+            "count": 154
         },
         {
             "name": "Tehran",
             "lat": 35.6892,
             "lon": 51.389,
-            "count": 289
+            "count": 285
         },
         {
             "name": "United Kingdom",
@@ -2762,35 +2734,35 @@ const HORMUZ_DATA = {
             "name": "Washington",
             "lat": 38.9072,
             "lon": -77.0369,
-            "count": 55
+            "count": 49
         },
         {
             "name": "Qatar",
             "lat": 25.3548,
             "lon": 51.1839,
-            "count": 181
+            "count": 165
         },
         {
             "name": "Syria",
             "lat": 34.8021,
             "lon": 38.9968,
-            "count": 20
+            "count": 24
         },
         {
             "name": "Yemen",
             "lat": 15.5527,
             "lon": 48.5164,
-            "count": 28
+            "count": 34
         }
     ],
     "top_persons": [
         {
             "name": "Donald Trump",
-            "count": 1766
+            "count": 1767
         },
         {
             "name": "Hormuz Strait",
-            "count": 186
+            "count": 191
         },
         {
             "name": "Reopen Hormuz",
@@ -2798,11 +2770,11 @@ const HORMUZ_DATA = {
         },
         {
             "name": "Hormuz Reopens",
-            "count": 25
+            "count": 23
         },
         {
             "name": "Bab El-Mandeb",
-            "count": 23
+            "count": 21
         },
         {
             "name": "Asharq Al-Awsat",
@@ -2810,19 +2782,19 @@ const HORMUZ_DATA = {
         },
         {
             "name": "Lewis Pugh",
-            "count": 19
+            "count": 17
         },
         {
             "name": "Marco Rubio",
             "count": 13
         },
         {
-            "name": "Hormuz Attacks",
-            "count": 12
+            "name": "Hormuz Disruptions",
+            "count": 11
         },
         {
-            "name": "Safak English",
-            "count": 11
+            "name": "Hormuz Reopening",
+            "count": 10
         }
     ]
 };
